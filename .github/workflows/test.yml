@@ -289,7 +289,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: d-e-s-o/bpflint@8a10eab33b187ef6df98b86efa48cb4164fd2ba6
+      - uses: d-e-s-o/bpflint@341fd379df617bab769050ed11f3523e94319a49
       - run: |
           find . -iname '*.bpf.c' > bpf.c.files
           bpflinter '@bpf.c.files'
